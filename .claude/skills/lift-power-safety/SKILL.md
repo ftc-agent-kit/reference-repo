@@ -91,7 +91,7 @@ Last confirmed in step with the code at commit `6a7dea2`.
 | `TeamCode/src/main/java/org/firstinspires/ftc/teamcode/robot/logic/StallCut.java` | `clear`, `update` | both tests. Orders of loops only in `everyOrderOfLoopsKeepsThePowerPromise` |
 | `TeamCode/src/main/java/org/firstinspires/ftc/teamcode/lib/hardware/CachedMotor.java` | `setPower`, `getCurrentPosition` | both tests, through `Lift.periodic` |
 | `TeamCode/src/main/java/org/firstinspires/ftc/teamcode/robot/constants/LiftConstants.java` | `TICKS_PER_INCH`, `kP`, `kG`, `MAX_POWER`, `POWER_WRITE_TOLERANCE`, `BOTTOM_IN`, `TOP_IN`, `SCORE_IN`, `STEP_IN`, `TOLERANCE_IN`, `LIMIT_MARGIN_IN`, `STALL_IN`, `STALL_MS` | read by both tests. `kD` is held at 0 |
-| CubeLib `PIDController.calculate`, `com.github.kleongf:Cubelib:7692281` | with `kI` and `kD` at 0 | MODEL |
+| CubeLib `PIDController.calculate`, `io.github.kleongf:Cubelib:1.0.0-beta.3` | with `kI` and `kD` at 0 | MODEL |
 
 ## Not covered
 

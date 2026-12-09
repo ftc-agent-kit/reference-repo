@@ -13,7 +13,7 @@ Use it in two ways:
 |---|---|
 | FTC SDK | 12.0.0 |
 | Pedro Pathing | `com.pedropathing:revhub:3.0.2` and `com.pedropathing:tuning:1.0.3` |
-| CubeLib | `com.github.kleongf:Cubelib:7692281`, through JitPack |
+| CubeLib | `io.github.kleongf:Cubelib:1.0.0-beta.3`, from Maven Central |
 | FTC Dashboard | `com.acmerobotics.dashboard:dashboard:0.6.0` |
 
 The skeleton is the official FTC SDK 12.0.0 project, as used by the Pedro Pathing quickstart. The sample OpModes, `.github` and the docs media were removed. The dependencies are in `build.dependencies.gradle`.
@@ -217,7 +217,7 @@ The unit tests run without a robot. Nothing here has run on a Control Hub. A tea
 - That the lift is unpowered and braked during Init. The SDK 12.0.0 bytecode shows every motor set to zero power and float at each init, and `Lift` then sets brake. How hard the brake resists a hand, and how fast the lift sinks, depends on the slide and has not been seen.
 - The 500 ms wait at init and the IMU recalibration, read from Pedro Pathing 3.0.2's source. Whether the Pinpoint's heading drifts when the robot is bumped during it has not been seen.
 - The 1 in margin outside the lift's travel. A lift that overshoots the top by more than that loses power, drops back, and gets power again.
-- A build from a fresh clone. CubeLib comes from JitPack. The app has been built only from a computer that already had every library downloaded. Whether JitPack still serves `com.github.kleongf:Cubelib:7692281` to a new computer has not been checked.
+- A build from a fresh clone. The app has been built only from a computer that already had every library downloaded.
 
 ## Licence
 
